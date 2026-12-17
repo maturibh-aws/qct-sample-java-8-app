@@ -26,7 +26,8 @@ class DownloadControllerSpec extends Specification {
 
 	private MockMvc mockMvc
 
-	private static final String TEXT_FILE = '/download/' + FileExamples.TXT_FILE_UUID + '/file.txt';
+	// not final: Groovy 4 would constant-fold the initializer at compile time, freezing a compile-time random UUID
+	private static String TEXT_FILE = '/download/' + FileExamples.TXT_FILE_UUID + '/file.txt';
 
 	@Autowired
 	public void setWebApplicationContext(WebApplicationContext wac) {
