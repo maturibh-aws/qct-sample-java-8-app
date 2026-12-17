@@ -8,6 +8,9 @@
         <project.build.sourceEncoding>UTF-8</project.build.sourceEncoding>
         <spring.version>4.1.1.RELEASE</spring.version>
         <java.version>17</java.version>
+        <tomcat.version>10.1.59</tomcat.version>
+        <jackson-bom.version>2.21.10</jackson-bom.version>
+        <logback.version>1.5.38</logback.version>
     </properties>
     <parent>
         <groupId>org.springframework.boot</groupId>
