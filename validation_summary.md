@@ -64,4 +64,4 @@ Spring Boot 3.5 is the last 3.x line (OSS support ended 2026-06-30). Moving to S
 
 ## Environment prerequisites
 - JDK 17 (`/opt/jdk/17`) for build and runtime. JDK 8 was used only for the baseline.
-- Maven 3.9.8 through the Maven wrapper (`./mvnw`). No other host-level installs are needed.
+- Maven 3.9.16 through the Maven wrapper (`./mvnw`). No other host-level installs are needed.
