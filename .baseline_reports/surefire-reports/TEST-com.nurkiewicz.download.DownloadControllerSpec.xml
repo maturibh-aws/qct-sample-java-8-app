@@ -1,0 +1,107 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<testsuite name="com.nurkiewicz.download.DownloadControllerSpec" time="2.261" tests="12" errors="0" skipped="0" failures="2">
+  <properties>
+    <property name="jansi.mode" value="strip"/>
+    <property name="java.runtime.name" value="OpenJDK Runtime Environment"/>
+    <property name="sun.boot.library.path" value="/opt/jdk/8/jre/lib/aarch64"/>
+    <property name="java.vm.version" value="25.514-b01"/>
+    <property name="java.vm.vendor" value="Amazon.com Inc."/>
+    <property name="maven.multiModuleProjectDirectory" value="/workspace/repo"/>
+    <property name="java.vendor.url" value="https://aws.amazon.com/corretto/"/>
+    <property name="path.separator" value=":"/>
+    <property name="guice.disable.misplaced.annotation.check" value="true"/>
+    <property name="java.vm.name" value="OpenJDK 64-Bit Server VM"/>
+    <property name="file.encoding.pkg" value="sun.io"/>
+    <property name="sun.java.launcher" value="SUN_STANDARD"/>
+    <property name="sun.os.patch.level" value="unknown"/>
+    <property name="java.vm.specification.name" value="Java Virtual Machine Specification"/>
+    <property name="user.dir" value="/workspace/repo"/>
+    <property name="java.runtime.version" value="1.8.0_514-b01"/>
+    <property name="java.awt.graphicsenv" value="sun.awt.X11GraphicsEnvironment"/>
+    <property name="java.endorsed.dirs" value="/opt/jdk/8/jre/lib/endorsed"/>
+    <property name="os.arch" value="aarch64"/>
+    <property name="java.io.tmpdir" value="/tmp"/>
+    <property name="line.separator" value="&#10;"/>
+    <property name="java.vm.specification.vendor" value="Oracle Corporation"/>
+    <property name="https.proxyHost" value="gateway"/>
+    <property name="os.name" value="Linux"/>
+    <property name="classworlds.conf" value="/tmp/amie/home/.m2/wrapper/dists/apache-maven-3.9.8/af622e91/bin/m2.conf"/>
+    <property name="sun.jnu.encoding" value="UTF-8"/>
+    <property name="java.library.path" value="/usr/java/packages/lib/aarch64:/lib:/usr/lib:/usr/lib64:/lib64"/>
+    <property name="http.proxyPort" value="3128"/>
+    <property name="maven.conf" value="/tmp/amie/home/.m2/wrapper/dists/apache-maven-3.9.8/af622e91/conf"/>
+    <property name="java.specification.name" value="Java Platform API Specification"/>
+    <property name="java.class.version" value="52.0"/>
+    <property name="sun.management.compiler" value="HotSpot 64-Bit Tiered Compilers"/>
+    <property name="os.version" value="6.12.67-linuxkit"/>
+    <property name="library.jansi.path" value="/tmp/amie/home/.m2/wrapper/dists/apache-maven-3.9.8/af622e91/lib/jansi-native"/>
+    <property name="user.home" value="/workspace"/>
+    <property name="user.timezone" value="Etc/UTC"/>
+    <property name="java.awt.printerjob" value="sun.print.PSPrinterJob"/>
+    <property name="java.specification.version" value="1.8"/>
+    <property name="file.encoding" value="UTF-8"/>
+    <property name="user.name" value="amie"/>
+    <property name="java.class.path" value="/tmp/amie/home/.m2/wrapper/dists/apache-maven-3.9.8/af622e91/boot/plexus-classworlds-2.8.0.jar"/>
+    <property name="java.vm.specification.version" value="1.8"/>
+    <property name="sun.arch.data.model" value="64"/>
+    <property name="java.home" value="/opt/jdk/8/jre"/>
+    <property name="sun.java.command" value="org.codehaus.plexus.classworlds.launcher.Launcher -B -gs /opt/maven/conf/settings.xml clean verify"/>
+    <property name="java.specification.vendor" value="Oracle Corporation"/>
+    <property name="user.language" value="en"/>
+    <property name="awt.toolkit" value="sun.awt.X11.XToolkit"/>
+    <property name="java.vm.info" value="mixed mode"/>
+    <property name="java.version" value="1.8.0_514"/>
+    <property name="java.ext.dirs" value="/opt/jdk/8/jre/lib/ext:/usr/java/packages/lib/ext"/>
+    <property name="sun.boot.class.path" value="/opt/jdk/8/jre/lib/resources.jar:/opt/jdk/8/jre/lib/rt.jar:/opt/jdk/8/jre/lib/sunrsasign.jar:/opt/jdk/8/jre/lib/jsse.jar:/opt/jdk/8/jre/lib/jce.jar:/opt/jdk/8/jre/lib/charsets.jar:/opt/jdk/8/jre/lib/jfr.jar:/opt/jdk/8/jre/classes"/>
+    <property name="http.proxyHost" value="gateway"/>
+    <property name="java.vendor" value="Amazon.com Inc."/>
+    <property name="java.specification.maintenance.version" value="6"/>
+    <property name="maven.home" value="/tmp/amie/home/.m2/wrapper/dists/apache-maven-3.9.8/af622e91"/>
+    <property name="file.separator" value="/"/>
+    <property name="java.vendor.url.bug" value="https://github.com/corretto/corretto-8/issues/"/>
+    <property name="sun.cpu.endian" value="little"/>
+    <property name="sun.io.unicode.encoding" value="UnicodeLittle"/>
+    <property name="https.proxyPort" value="3128"/>
+    <property name="sun.cpu.isalist" value=""/>
+  </properties>
+  <testcase name="should return bytes of existing file" classname="com.nurkiewicz.download.DownloadControllerSpec" time="2.129"/>
+  <testcase name="should return 404 and no content" classname="com.nurkiewicz.download.DownloadControllerSpec" time="0.006"/>
+  <testcase name="should send file if ETag not present" classname="com.nurkiewicz.download.DownloadControllerSpec" time="0.009"/>
+  <testcase name="should send file if ETag present but not matching" classname="com.nurkiewicz.download.DownloadControllerSpec" time="0.027"/>
+  <testcase name="should not send file if ETag matches content" classname="com.nurkiewicz.download.DownloadControllerSpec" time="0.008"/>
+  <testcase name="should not return file if wasn&apos;t modified recently" classname="com.nurkiewicz.download.DownloadControllerSpec" time="0.033">
+    <failure message="Status expected:&lt;304&gt; but was:&lt;200&gt;" type="java.lang.AssertionError"><![CDATA[java.lang.AssertionError: Status expected:<304> but was:<200>
+	at org.springframework.test.util.AssertionErrors.fail(AssertionErrors.java:60)
+	at org.springframework.test.util.AssertionErrors.assertEquals(AssertionErrors.java:89)
+	at org.springframework.test.web.servlet.result.StatusResultMatchers$10.match(StatusResultMatchers.java:653)
+	at org.springframework.test.web.servlet.MockMvc$1.andExpect(MockMvc.java:152)
+	at com.nurkiewicz.download.DownloadControllerSpec.should not return file if wasn't modified recently(DownloadControllerTest.groovy:97)
+]]></failure>
+    <system-out><![CDATA[01:41:27.424 | main | INFO  | o.s.m.w.MockServletContext | Initializing Spring FrameworkServlet ''
+01:41:27.424 | main | INFO  | o.s.t.w.s.TestDispatcherServlet | FrameworkServlet '': initialization started
+01:41:27.425 | main | INFO  | o.s.t.w.s.TestDispatcherServlet | FrameworkServlet '': initialization completed in 1 ms
+01:41:27.447 | main | DEBUG | c.n.d.FileStorageStub | Downloading eb6493a7-dfd2-4297-9206-028fe9c9f14f
+01:41:27.447 | main | DEBUG | c.n.d.ExistingFile | Serving GET 'FileSystemPointer{target=/workspace/repo/target/test-classes/download.txt, originalName=download.txt, size=6, tag=0a50261ebd1a390fed2bf326f2673c145582a6342d523204973d0219337f81616a8069b012587cf5635f6925f1b56c360230c19b273500ee013e030601bf2425, mediaType=null}'
+]]></system-out>
+  </testcase>
+  <testcase name="should not return file if server has older version than the client" classname="com.nurkiewicz.download.DownloadControllerSpec" time="0.006"/>
+  <testcase name="should return file if was modified after last retrieval" classname="com.nurkiewicz.download.DownloadControllerSpec" time="0.013"/>
+  <testcase name="should return 200 OK on HEAD request, but without body" classname="com.nurkiewicz.download.DownloadControllerSpec" time="0.004"/>
+  <testcase name="should return 304 on HEAD request if we have cached version" classname="com.nurkiewicz.download.DownloadControllerSpec" time="0.005"/>
+  <testcase name="should return Content-length header" classname="com.nurkiewicz.download.DownloadControllerSpec" time="0.006"/>
+  <testcase name="should return content type in response" classname="com.nurkiewicz.download.DownloadControllerSpec" time="0.015">
+    <failure message="Response header Content-Type expected:&lt;text/plain&gt; but was:&lt;null&gt;" type="java.lang.AssertionError"><![CDATA[java.lang.AssertionError: Response header Content-Type expected:<text/plain> but was:<null>
+	at org.springframework.test.util.AssertionErrors.fail(AssertionErrors.java:60)
+	at org.springframework.test.util.AssertionErrors.assertEquals(AssertionErrors.java:89)
+	at org.springframework.test.web.servlet.result.HeaderResultMatchers$2.match(HeaderResultMatchers.java:67)
+	at org.springframework.test.web.servlet.MockMvc$1.andExpect(MockMvc.java:152)
+	at com.nurkiewicz.download.DownloadControllerSpec.should return content type in response(DownloadControllerTest.groovy:168)
+]]></failure>
+    <system-out><![CDATA[01:41:27.491 | main | INFO  | o.s.m.w.MockServletContext | Initializing Spring FrameworkServlet ''
+01:41:27.491 | main | INFO  | o.s.t.w.s.TestDispatcherServlet | FrameworkServlet '': initialization started
+01:41:27.493 | main | INFO  | o.s.t.w.s.TestDispatcherServlet | FrameworkServlet '': initialization completed in 2 ms
+01:41:27.495 | main | DEBUG | c.n.d.FileStorageStub | Downloading eb6493a7-dfd2-4297-9206-028fe9c9f14f
+01:41:27.495 | main | DEBUG | c.n.d.ExistingFile | Serving HEAD 'FileSystemPointer{target=/workspace/repo/target/test-classes/download.txt, originalName=download.txt, size=6, tag=0a50261ebd1a390fed2bf326f2673c145582a6342d523204973d0219337f81616a8069b012587cf5635f6925f1b56c360230c19b273500ee013e030601bf2425, mediaType=null}'
+]]></system-out>
+  </testcase>
+</testsuite>
